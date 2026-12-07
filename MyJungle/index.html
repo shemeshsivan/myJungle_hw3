@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Jungle Sivan</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700;900&display=swap">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="topHeader">
+        <img id="bookCover" src="images/junglebook.jpg" alt="ספר הג'ונגל">
+        <div id="headerText">
+            <p class="bookLabel">~ פרק ראשון ~</p>
+            <h1>ספר הג'ונגל</h1>
+            <p class="inspiration">בהשראת ספר הג'ונגל</p>
+            <p class="subtitle">לחצו על חיה או על המקש שלה במקלדת ותשמעו אותה</p>
+
+            <button id="musicButton" type="button">🎵 הפעל מוזיקה</button>
+            <p id="musicMessage" class="hidden">🥁 לחצו בכל מקום בדף כדי להפעיל את קולות הג'ונגל</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="infoPanel">
+            <div class="infoBox">
+                <h2>מספר הקולות שהושמעו</h2>
+                <p id="soundCounter">0</p>
+            </div>
+        </section>
+        <section id="animalsGrid">
+
+            <div class="animalCard" id="bear">
+                <img src="images/bear.png" alt="באלו הדוב">
+                <h3>באלו</h3>
+                <p class="role">הדוב שמלמד את חוק הג'ונגל</p>
+                <span class="keyLetter">A</span>
+            </div>
+
+            <div class="animalCard" id="panther">
+                <img src="images/panther.png" alt="בגירה הפנתר השחור">
+                <h3>בגירה</h3>
+                <p class="role">הפנתר השחור, השומר של מוגלי</p>
+                <span class="keyLetter">S</span>
+            </div>
+
+            <div class="animalCard" id="tiger">
+                <img src="images/tiger.png" alt="שיר חאן הנמר">
+                <h3>שיר חאן</h3>
+                <p class="role">הנמר המאיים של הג'ונגל</p>
+                <span class="keyLetter">D</span>
+            </div>
+
+            <div class="animalCard" id="python">
+                <img src="images/python.png" alt="קא הפיתון">
+                <h3>קא</h3>
+                <p class="role">הנחש הערמומי</p>
+                <span class="keyLetter">F</span>
+            </div>
+
+            <div class="animalCard" id="wolf">
+                <img src="images/wolf.png" alt="אקלה הזאב">
+                <h3>אקלה</h3>
+                <p class="role">מנהיג להקת הזאבים</p>
+                <span class="keyLetter">G</span>
+            </div>
+
+            <div class="animalCard" id="elephant">
+                <img src="images/elephant.png" alt="האתי הפיל">
+                <h3>האתי</h3>
+                <p class="role">הפיל הזקן</p>
+                <span class="keyLetter">H</span>
+            </div>
+
+            <div class="animalCard" id="monkey">
+                <img src="images/monkey.png" alt="בנדר-לוג הקופים">
+                <h3>בנדר-לוג</h3>
+                <p class="role">שבט הקופים</p>
+                <span class="keyLetter">J</span>
+            </div>
+
+            <div class="animalCard" id="kite">
+                <img src="images/kite.png" alt="צ'יל הדיה">
+                <h3>צ'יל</h3>
+                <p class="role">הציפור ששומרת </p>
+                <span class="keyLetter">K</span>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
